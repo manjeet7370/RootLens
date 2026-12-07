@@ -1,0 +1,15 @@
+export const config = {
+  port: +process.env.PORT || 5000,
+  databaseUrl: process.env.DATABASE_URL,
+  redisUrl: process.env.REDIS_URL || 'redis://localhost:6379',
+  jwtSecret: process.env.JWT_SECRET || 'dev-access-secret',
+  jwtRefreshSecret: process.env.JWT_REFRESH_SECRET || 'dev-refresh-secret',
+  geminiKey: process.env.GEMINI_API_KEY || '',
+  embeddingModel: process.env.EMBEDDING_MODEL || 'text-embedding-004',
+  llmModel: process.env.LLM_MODEL || 'gemini-2.5-flash',
+  rateLimitPerMin: +process.env.RATE_LIMIT_PER_MIN || 100,
+  workerConcurrency: +process.env.WORKER_CONCURRENCY || 5,
+  similarityThreshold: 0.65,
+  topK: 3,
+  corsOrigin: process.env.CORS_ORIGIN || 'http://localhost:3000',
+};
